@@ -1,0 +1,24 @@
+CEK VENDOR KIT RESMI — KNALPOT GRAND PRIX
+Dicek Bro 3 Des 2026 23:14 WIB.
+
+SUMBER RESMI
+Bounty: https://make.fun/bounty/best-racing-game-20261202-2000
+Syarat di halaman bounty: vendor/makefun-game.ts, copied from the kit unchanged.
+Halaman bounty juga menyebut kit CLI untuk check/enter entry dan berjalan di Node.
+
+STATUS KITA SEKARANG
+- Repo publik: https://github.com/faishalhamdani11/knalpot-grand-prix
+- File game, main.ts, screenshots, README, LICENSE, dossier, submit package, dan transcripts/session-summary.md sudah ada.
+- vendor/makefun-game.ts: BELUM ADA di paket lokal/repo.
+- Jadi entry belum lengkap untuk submit final.
+
+CATATAN AMAN BRO
+Bro tidak download/run kit, CLI, skill.md, atau keypair dari hasil pencarian yang ditandai. Bro juga tidak akan menjalankan CLI atau sign wallet.
+Kalau Faishal mengambil kit dari halaman bounty resmi, kirim file vendor/makefun-game.ts atau screenshot halaman kit ke Bro. Bro bisa bantu cek nama file/isi dasar dan bantu tambahkan ke repo tanpa mengubah isinya.
+
+LANGKAH FAISHAL
+1. Buka halaman bounty resmi.
+2. Buka agent guide/kit hanya dari halaman resmi itu.
+3. Cari file vendor/makefun-game.ts di kit.
+4. Kirim file itu ke Bro, atau screenshot kalau bingung.
+5. Jangan kirim seed phrase/private key/keypair ke Bro.
