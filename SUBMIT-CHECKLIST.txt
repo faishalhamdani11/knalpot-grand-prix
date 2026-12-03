@@ -1,0 +1,34 @@
+CHECKLIST SUBMIT MAKE.FUN — KNALPOT GRAND PRIX
+Bounty: Make the best racing game
+Link: https://make.fun/bounty/best-racing-game-20261202-2000
+Deadline: Jumat 4 Des 2026 03:00 WIB
+Status: game lokal selesai, BELUM disubmit/claim.
+
+SUDAH SIAP DI PAKET BRO:
+[OK] game/index.html, game/style.css, game/game.js — game statis offline, tanpa network request.
+[OK] main.ts di root — Node packaging script, sudah dites jalan dan menulis out/.
+[OK] screenshots/menu.png, screenshots/race.png, screenshots/finish.png — real render dari game.
+[OK] LICENSE MIT dan README.md.
+[OK] Zip paket: makefun-racing-game.zip.
+
+YANG MASIH HARUS FAISHAL SIAPKAN SENDIRI:
+[ ] Akun GitHub milik Faishal. Buat public repository baru untuk entry ini, lalu upload isi folder makefun-racing-game.
+[ ] Pastikan struktur repo: main.ts di root, folder game/, folder screenshots/, LICENSE, README.md.
+[ ] vendor/makefun-game.ts dari kit resmi bounty, disalin tanpa diubah. Bro tidak download/run kit atau CLI dari hasil pencarian yang ditandai; ambil hanya dari halaman bounty resmi saat kamu submit dan cek dulu isinya.
+[ ] Transcript sesi AI coding-agent yang membangun game. Bro sudah siapkan ringkasan sesi di SUBMISSION-NOTES.md, tapi transcript resmi/export sesi tetap kamu lampirkan sesuai form submit.
+[ ] Wallet Solana/keypair untuk sign/submit/claim. Pakai wallet khusus bounty, jangan wallet utama. Jangan pernah kirim seed phrase/private key ke Bro atau siapa pun.
+[ ] Submit dari akunmu sendiri sebelum deadline. Bro tidak login, sign, submit, atau claim atas nama Faishal.
+
+CEK CEPAT SEBELUM SUBMIT:
+1. Buka game/index.html di Chrome desktop. Pastikan game bisa start dengan Enter/W.
+2. Coba drive pakai WASD/arrow keys. Pastikan HUD lap, speed km/h, posisi, minimap terlihat.
+3. Pastikan screenshot race menunjukkan track, mobil, lap counter, speed readout, dan finish line.
+4. Jalankan node main.ts. Pastikan out/dossier.json dan out/game/ terbentuk.
+5. Upload ke GitHub public repo. Jangan upload seed phrase/private key/.env apa pun.
+6. Submit link repo/source bundle ke bounty. Simpan bukti submit/screenshot hasil submit.
+7. Kalau menang, claim reward dari wallet yang sama sesuai instruksi platform.
+
+CATATAN RISIKO:
+- Reward total $100 dibagi 50 places; juara 1 $20, bukan $100 untuk satu orang.
+- Entry dinilai AI judge dari screenshot + outline source, jadi screenshot race adalah yang paling penting.
+- Jangan bayar entry fee untuk bounty lain tanpa keputusanmu sendiri. Bounty racing ini tidak tercantum entry fee di halaman yang Bro cek.

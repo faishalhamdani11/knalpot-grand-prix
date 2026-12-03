@@ -1,0 +1,27 @@
+LANGKAH SUPER SIMPEL — SUBMIT KNALPOT GRAND PRIX
+
+Bro sudah bikin game + repo lokal siap upload.
+Yang Bro tidak bisa lakukan: login GitHub kamu, sign wallet, dan pencet submit final atas namamu. Itu harus kamu, karena nempel ke akun dan wallet kamu.
+
+Kamu cuma perlu 4 langkah ini:
+
+1. Bikin / login GitHub
+   - Kalau belum punya, daftar dulu pakai email kamu.
+   - Jangan kasih password/OTP ke Bro.
+
+2. Buat repository public baru
+   - Nama bebas, contoh: knalpot-grand-prix
+   - Pilih Public.
+   - Upload isi folder makefun-racing-game.
+
+3. Tambahkan file kit resmi
+   - Bounty minta vendor/makefun-game.ts dari kit resmi.
+   - Ambil dari halaman bounty resmi saat submit, jangan dari link acak.
+   - Kalau bingung, screenshot layarnya ke Bro, nanti Bro pandu.
+
+4. Submit + sign
+   - Submit link GitHub repo kamu ke bounty.
+   - Saat diminta sign wallet, kamu sign sendiri pakai wallet khusus bounty.
+   - Jangan pernah kirim seed phrase/private key ke Bro atau siapa pun.
+
+Kalau mentok di langkah mana pun, kirim screenshot ke Bro. Bro pandu satu-satu sampai beres.
