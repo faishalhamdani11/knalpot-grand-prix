@@ -1,0 +1,37 @@
+PAKET SUBMIT MAKE.FUN — KNALPOT GRAND PRIX
+Disiapkan Bro untuk Faishal, 3 Des 2026 malam WIB.
+
+BOUNTY
+Nama: Make the best racing game
+Link: https://make.fun/bounty/best-racing-game-20261202-2000
+Reward: $100 total, 50 places paid (1st $20)
+Deadline: Jumat 4 Des 2026 03:00 WIB / Thu Dec 3 2026 20:00 UTC
+
+REPO ENTRY
+GitHub: https://github.com/faishalhamdani11/knalpot-grand-prix
+Branch: main
+Status repo: public, sudah terisi dan terverifikasi.
+Isi penting:
+- main.ts di root
+- game/index.html, game/style.css, game/game.js
+- screenshots/menu.png, screenshots/race.png, screenshots/finish.png
+- README.md, LICENSE MIT, SUBMISSION-NOTES.md, SUBMIT-CHECKLIST.txt
+
+YANG MASIH KURANG SEBELUM SUBMIT FINAL
+[ ] vendor/makefun-game.ts dari kit resmi bounty, disalin tanpa diubah.
+[ ] Transcript sesi AI coding-agent yang membangun game. Ringkasan sesi Bro siapkan di transcripts/session-summary.md; kalau form submit minta transcript mentah/export, lampirkan export sesi ini.
+[ ] Wallet Solana/keypair untuk sign/submit/claim. Pakai wallet khusus bounty, jangan wallet utama.
+[ ] Submit entry dari akun Faishal sendiri sebelum deadline.
+
+BATASAN AMAN
+- Bro tidak sign wallet, tidak submit make.fun, tidak claim atas nama Faishal.
+- Jangan pernah kirim seed phrase/private key ke Bro atau siapa pun.
+- Jangan download/run kit/CLI dari link acak; hanya dari halaman bounty resmi dan cek dulu isinya.
+
+LANGKAH FAISHAL SAAT SUBMIT
+1. Buka link bounty.
+2. Masuk/daftar sesuai alur make.fun dengan akunmu sendiri.
+3. Submit repo: https://github.com/faishalhamdani11/knalpot-grand-prix
+4. Lampirkan transcript sesi bila diminta.
+5. Sign pakai wallet khusus bounty saat diminta.
+6. Simpan screenshot/bukti submit dan kirim ke Bro untuk dicek.
