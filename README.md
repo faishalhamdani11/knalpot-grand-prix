@@ -1,6 +1,10 @@
 # Knalpot Grand Prix
 
-Original offline browser racing game prepared for the make.fun bounty **“Make the best racing game”**.
+[![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun rank](https://make.fun/badge/best-racing-game-20261202-2000/faishalhamdani11/knalpot-grand-prix/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun reward](https://make.fun/badge/best-racing-game-20261202-2000/faishalhamdani11/knalpot-grand-prix/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+
+Original offline browser racing game prepared for the make.fun bounty [“Make the best racing game”](https://make.fun/bounty/best-racing-game-20261202-2000).
 
 ## Play locally
 
