@@ -29,4 +29,6 @@ That copies the static game into `out/game/` and writes `out/dossier.json`.
 
 ## Submission notes
 
-This workspace contains the playable entry and screenshots. Before any make.fun submission, Faishal still needs to handle the account-side steps himself: public GitHub repository/source bundle ownership, the official kit/vendor file required by the bounty, session transcript upload, wallet/keypair signing, submit, and claim. Bro prepared the game package only and did not create accounts, sign, submit, or claim anything.
+Public repository: https://github.com/faishalhamdani11/knalpot-grand-prix
+
+Before any make.fun submission, Faishal still needs to handle the remaining account-side steps himself: the official kit/vendor file required by the bounty, session transcript upload, wallet/keypair signing, submit, and claim. Bro prepared the game package and GitHub repository contents, but did not sign, submit, or claim anything.
